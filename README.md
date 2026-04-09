@@ -88,3 +88,5 @@ Tens problemes? Obre un **Issue** al repositori plantilla o contacta amb el te
 
 -----
 Ja està! Ara pots resoldre les consultes y rebre feedback automatitzat. 🎯
+
+#ITA.S2.04
